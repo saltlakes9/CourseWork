@@ -1,0 +1,104 @@
+.successContainer {
+  min-height: 70vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  background-color: #f9f9f9;
+}
+
+.successContent {
+  text-align: center;
+  background-color: white;
+  padding: 60px 40px;
+  border-radius: 8px;
+  -webkit-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+}
+
+.checkmark {
+  width: 80px;
+  height: 80px;
+  background-color: #27ae60;
+  color: white;
+  font-size: 48px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+  -webkit-animation: scaleIn 0.5s ease-out;
+          animation: scaleIn 0.5s ease-out;
+}
+
+@-webkit-keyframes scaleIn {
+  from {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+  }
+  to {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+  }
+  to {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #151515;
+  margin: 0 0 16px 0;
+}
+
+p {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 12px 0;
+  line-height: 1.6;
+}
+
+.orderInfo {
+  color: #27ae60;
+  font-weight: 500;
+  margin: 24px 0 !important;
+}
+
+.continueLink {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: #151515;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  margin-top: 24px;
+}
+
+.continueLink:hover {
+  background-color: #2a2a2a;
+}
+/*# sourceMappingURL=success.module.css.map */
